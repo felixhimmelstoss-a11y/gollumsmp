@@ -1,0 +1,10 @@
+{
+  "item.gollumsmp.waffle": "waffle",
+  "item.gollumsmp.red_ice_sphere": "Red scoop of ice cream",
+  "item.gollumsmp.green_ice_sphere": "green scoop of ice cream",
+  "item.gollumsmp.blue_ice_sphere": "blue scoop of ice cream",
+  "item.gollumsmp.red_ice_bucket": "Raw Ice milk",
+  "item.gollumsmp.blue_ice_bucket": "Raw Ice milk",
+  "item.gollumsmp.green_ice_bucket": "Raw Ice milk",
+  "itemGroup.gollumsmp.gollum_group": "Ice Mod"
+}

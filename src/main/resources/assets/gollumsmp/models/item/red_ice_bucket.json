@@ -1,0 +1,7 @@
+
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gollumsmp:item/red_ice_bucket"
+  }
+}
